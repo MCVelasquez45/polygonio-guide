@@ -3,6 +3,12 @@
 > **Purpose:** Learn how to find, understand, and use [Polygon.io](https://polygon.io) API endpoints for **stocks, options, indices, forex, and crypto** — using REST, WebSockets, and the official JavaScript client library (`@polygon.io/client-js`).  
 > This guide includes **blog tutorials**, **YouTube demos**, **MCP integration**, and **student practice labs**.
 
+**At a glance**
+
+- **What it is:** a student guide and set of practice labs for working with market-data APIs.
+- **Stack:** JavaScript (Node.js), Polygon.io REST and WebSocket APIs, `@polygon.io/client-js`.
+- **How to use it:** sign up for a Polygon.io API key, keep it in a `.env` file (see *Setup & Authentication* below), then work through the sections and labs in order.
+
 ---
 
 ## 🏅 Earn Badges & Watch Tutorials
